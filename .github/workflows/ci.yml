@@ -24,7 +24,7 @@ jobs:
       - name: Setup graphviz
         uses: ts-graphviz/setup-graphviz@v2
       - name: Setup typst
-        uses: typst-community/setup-typst@v4
+        uses: typst-community/setup-typst@v5
       - name: Print tools version
         run: |
           lake --version
