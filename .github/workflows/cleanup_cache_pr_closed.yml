@@ -13,4 +13,4 @@ jobs:
       contents: read
       pull-requests: read
     steps:
-      - uses: opengrabeso/clean-cache@v1.1.0
+      - uses: opengrabeso/clean-cache@v2.1.0
