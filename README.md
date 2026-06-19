@@ -1,0 +1,3 @@
+In this project I use a version of the repository FormalisedFormalLogic/Foundation to formalise the Paris-Harrington theorem. My code is all in the folder Foundation/mycode. The other code is not written by me and I have not modified it. It is here to archive a version of the library where my code works.
+
+As of now I have managed to prove only the "zero" case of the induction of the finite ramsey theorem in Peano Arithmetic. Getting to the Paris-Harrigton theorem requires a lot of work still.
